@@ -1,57 +1,25 @@
 "use client";
 
-import { Button } from "@mui/material";
-import { useRouter } from "next/navigation";
+import { NavBar } from "@/components/NavBar";
 
 export default function Home() {
-  const router = useRouter();
-
   return (
-    <div className="w-full h-full flex flex-col justify-center items-center gap-[300px] text-blue-500 bg-black ">
-      <div className="flex flex-col justify-center items-center gap-[50px]">
-        <p className="w-full flex justify-center pt-[50px] font-bold text-6xl">
-          Tanu Construction
-        </p>
-
-        <div className="w-full flex justify-center gap-[24px]">
-          <Button
-            variant="outlined"
-            className="px-[100px] py-[12px] rounded-2x"
-            sx={{ width: "20%", px: "60px", py: "14px" }}
-            onClick={() => {
-              router.push("/login");
-            }}
-          >
-            Нэвтрэх
-          </Button>
-          <Button
-            variant="outlined"
-            className="px-[100px] py-[12px] rounded-2x"
-            sx={{ width: "20%", px: "60px", py: "14px" }}
-            onClick={() => {
-              router.push("/signup");
-            }}
-          >
-            Бүртгүүлэх
-          </Button>
+    <div className="w-full h-full bg-[#6ec0f0]">
+      <NavBar></NavBar>
+      <div className="w-full m-auto flex justify-center items-center py-[50px] text-white">
+        <div className=" m-auto flex flex-col gap-[30px]">
+          <div className="m-auto flex flex-col font-medium text-2xl">
+            <p className="m-auto">ЦАГ ЗАХИАЛГЫГ ХЭЗЭЭ Ч, ХААНААС Ч, ХАМГИЙН</p>
+            <p className="m-auto">ХЯЛБАРААР..</p>
+          </div>
+          <p className="m-auto">
+            Та өөрт хамгийн тохиромжтой өдөр, цагийг сонгон, хүссэн үйлчилгээгээ
+            урьдчилан захиалаарай!
+          </p>
         </div>
       </div>
 
-      <div className="w-full flex flex-col gap-[15px]  px-[100px]">
-        <p className="">Бидэнтэй холбогдох:</p>
-        <div className="flex flex-col gap-[8px]">
-          <a
-            href="https://tanusoft.mn"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:underline text-blue-400"
-          >
-            tanusoft.mn
-          </a>
-
-          <p>80122288</p>
-        </div>
-      </div>
+      <img src="/home-mockup 1.svg" className="w-[50%] h-[50%] m-auto"></img>
     </div>
   );
 }
